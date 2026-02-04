@@ -3,9 +3,10 @@
     flex-wrap: wrap;
     width: 500px;
     height: 500px;
+    --n: 16;
 }
 
 .items {
-    flex: 0 0 6.25%;
+    flex: 0 0 calc(100%/var(--n));
     aspect-ratio: 1 / 1;
 }
